@@ -23,11 +23,15 @@ Final-year CSE student at BRAC University, Dhaka. I work on making AI more relia
 **Full stack**
 - [Khayal](https://khayal-art.vercel.app) · A home for Bangladeshi artists, with an AI guide that finds art by mood or photo.
 - [Ayojon](https://ayojon-rentals.vercel.app) · Equipment rental by the hour, day, week or month, with live stock and Stripe payments.
+- [Bechedaw](https://bechedaw-bd.vercel.app) · A pre-owned marketplace with verified sellers, card payments and an AI assistant that only recommends real listings.
 - [Uthon](https://uthon-client.vercel.app) · Community service events with a district coverage map, QR check-in and verifiable certificates.
+
+**Graphics**
+- [Car Destroyer](https://github.com/aksaN000/car-destroyer-game) · A two-player OpenGL arcade shooter where every shape is rasterised with midpoint line and circle algorithms.
 
 ### Skills
 
-- **Languages** · Python, C, JavaScript, TypeScript, PHP, LaTeX, Bash
+- **Languages** · Python, C, JavaScript, TypeScript, LaTeX, Bash
 - **Machine learning** · PyTorch, Hugging Face, Lightning, scikit-learn, pandas, NumPy, W&B, Jupyter
 - **Web** · Next.js, React, Node.js, Express, MongoDB, Tailwind, MySQL
 - **Tooling** · Git, Linux, Vercel
