@@ -97,8 +97,7 @@ CHAPTERS = [
     ("II", "Current work", "IN PROGRESS"),
     ("III", "Selected works", "TEN PROJECTS"),
     ("IV", "Instruments", "WHAT I BUILD WITH"),
-    ("V", "Margins", "OFF THE CLOCK"),
-    ("VI", "Correspondence", "WHERE TO FIND ME"),
+    ("V", "Correspondence", "WHERE TO FIND ME"),
 ]
 
 
@@ -122,52 +121,28 @@ def chapter(num, title, caption, idx):
 
 # ───────────────────────────── preface ─────────────────────────────
 PREFACE = [
-    "Hello, I'm Aksan, someone who has to know how a thing works before I'm comfortable using it. "
-    "When I build something like a multithreaded process manager in C, I end up following its mutexes "
-    "and spinlocks down to the assembly. My thesis started the same way, from my own intuition about "
-    "memory and confidence in language models.",
-    "I like reasoning from first principles. More than once I've worked my way to an idea only to find it "
-    "already in the literature, which taught me to read earlier and build on what's there.",
+    "I'm Aksan, a final-year CSE student at BRAC University. I work on making language models more reliable "
+    "(my thesis cuts hallucination with confidence-aware memory) and build full-stack web apps.",
 ]
-DIRECTION = "Where I'm headed: a research-capable, systems-aware, full-stack AI engineer."
 
 
 def preface():
-    pad, size, lh, gap = 48, 22, 33, 18
-    width = W - 2 * pad
-    cap_size = 78
-    cap, rest = PREFACE[0][0], PREFACE[0][1:]
-    cap_w = measure(cap, "serif-md", cap_size) + 14
-    first = wrap(rest, "serif", size, width - cap_w)[:2]
-    remaining = rest[len(" ".join(first)):].strip()
-    y = pad + 26
-    out = [text(pad - 2, y + lh - 2, cap, "serif-md", cap_size, BRASS)]
-    for i, ln in enumerate(first + wrap(remaining, "serif", size, width)):
-        out.append(text(pad + (cap_w if i < 2 else 0), y, ln, "serif", size, IVORY))
+    pad, size, lh = 48, 23, 34
+    y = pad + 20
+    out = []
+    for ln in wrap(" ".join(PREFACE), "serif", size, W - 2 * pad):
+        out.append(text(pad, y, ln, "serif", size, IVORY))
         y += lh
-    for para in PREFACE[1:]:
-        y += gap
-        for ln in wrap(para, "serif", size, width):
-            out.append(text(pad, y, ln, "serif", size, IVORY))
-            y += lh
-    y += 20
-    out.append(f'<line x1="{pad}" y1="{y - 8}" x2="{pad + 44}" y2="{y - 8}" stroke="{BRASS}"/>')
-    y += 26
-    out.append(text(pad, y, DIRECTION, "serif-it", 23, BRASS))
-    h = int(y + pad - 8)
-    save("preface.svg", svg(W, h, plate(h, "\n".join(out)), ["serif", "serif-md", "serif-it"],
-                            " ".join(PREFACE) + " " + DIRECTION))
+    h = int(y + pad - 24)
+    save("preface.svg", svg(W, h, plate(h, "\n".join(out)), ["serif"],
+                            " ".join(PREFACE)))
 
 
 # ─────────────────────────── present tense ───────────────────────────
 PRESENT = [
-    ("THESIS", "CAEM, Confidence-Aware Episodic Memory: reducing hallucination in LLMs through episodic memory, "
-               "confidence estimation and self-improvement."),
-    ("BUILDING", "Root to End: interactive simulations that trace systems concepts from the kernel up to the code."),
+    ("THESIS", "CAEM: cutting hallucination in language models with confidence-aware episodic memory."),
+    ("BUILDING", "Khayal, a home for Bangladeshi artists, and Root to End, systems concepts traced from the kernel up."),
     ("WRITING", "From Zero, a book on the layer of computing a CS degree assumes but rarely teaches."),
-    ("NEXT", "An image-processing project, still on the drawing board."),
-    ("EXPLORING", "AI engineering, research and web development."),
-    ("PLANNED", "A hobby operating system in C, from scratch."),
 ]
 
 
@@ -259,8 +234,8 @@ INSTRUMENTS = [
     ("MACHINE LEARNING", [("pytorch", "PyTorch"), ("huggingface", "Hugging Face"), ("lightning", "Lightning"),
                           ("scikitlearn", "scikit-learn"), ("pandas", "pandas"), ("numpy", "NumPy"),
                           ("weightsandbiases", "W&B"), ("jupyter", "Jupyter")]),
-    ("WEB", [("react", "React"), ("nodedotjs", "Node.js"), ("express", "Express"), ("mongodb", "MongoDB"),
-             ("mysql", "MySQL"), ("mui", "MUI"), ("bootstrap", "Bootstrap")]),
+    ("WEB", [("nextdotjs", "Next.js"), ("react", "React"), ("nodedotjs", "Node.js"), ("express", "Express"),
+             ("mongodb", "MongoDB"), ("tailwindcss", "Tailwind"), ("mysql", "MySQL")]),
     ("TOOLING", [("git", "Git"), ("linux", "Linux"), ("vercel", "Vercel")]),
 ]
 
@@ -270,7 +245,7 @@ DEVICON_NAMES = {"nodedotjs": "nodejs", "mui": "materialui"}
 # Logos with no Devicon original, or whose brand colour vanishes on the dark plate.
 FLAT_COLORS = {"huggingface": "#FFD21E", "weightsandbiases": "#FFBE00", "lightning": "#792EE5",
                "gnubash": "#4EAA25", "latex": "#3aa7a7", "express": IVORY, "vercel": IVORY, "pandas": IVORY,
-               "mysql": "#4479A1", "linux": "#FCC624"}
+               "mysql": "#4479A1", "linux": "#FCC624", "nextdotjs": IVORY, "tailwindcss": "#38BDF8"}
 
 
 def icon_path(name):
@@ -305,31 +280,6 @@ def instruments():
     save("instruments.svg", svg(W, h, plate(h, "\n".join(out)), ["mono"], alt))
 
 
-# ───────────────────────────── margins ─────────────────────────────
-MARGINS = [
-    ("PLAYING", "Valorant, PUBG, CS2 and Clash Royale."),
-    ("WRITING", "Personal journals, in LaTeX."),
-    ("SOMEDAY", "A long list of places to see."),
-]
-
-
-def margins():
-    pad = 48
-    col = (W - 2 * pad) / len(MARGINS)
-    rows = max(len(wrap(line, "serif-it", 21, col - 40)) for _, line in MARGINS)
-    h = 86 + (rows - 1) * 26 + 42
-    out = []
-    for i, (label, line) in enumerate(MARGINS):
-        x = pad + i * col
-        if i:
-            out.append(f'<line x1="{x - 20:.1f}" y1="36" x2="{x - 20:.1f}" y2="{h - 36}" stroke="{HAIR}"/>')
-        out.append(text(x, 54, label, "mono", 11.5, BRASS, 0.26))
-        for j, ln in enumerate(wrap(line, "serif-it", 21, col - 40)):
-            out.append(text(x, 86 + j * 26, ln, "serif-it", 21, IVORY))
-    alt = " ".join(f"{a}: {b}" for a, b in MARGINS)
-    save("margins.svg", svg(W, h, plate(h, "\n".join(out)), ["serif-it", "mono"], alt))
-
-
 # ─────────────────────────── correspondence ───────────────────────────
 LINKS = [
     ("email", "EMAIL", "aksangoni.alif@gmail.com"),
@@ -352,17 +302,6 @@ def pill(slug, label, value):
     save(f"link-{slug}.svg", svg(pw, ph, body, ["serif", "mono"], f"{label.title()}: {value}"))
 
 
-# ───────────────────────────── colophon ─────────────────────────────
-def colophon():
-    h = 132
-    body = plate(h, f"""
-<line x1="{W / 2 - 30}" y1="38" x2="{W / 2 + 30}" y2="38" stroke="{BRASS}"/>
-{text(W / 2, 74, "Set in Cormorant Garamond and JetBrains Mono. Composed in Dhaka.", "serif-it", 19, MUTED, anchor="middle")}
-{text(W / 2, 102, "MD. AKSAN GONY ALIF · MMXXVI", "mono", 11, FAINT, 0.3, "middle")}
-""")
-    save("colophon.svg", svg(W, h, body, ["serif-it", "mono"], "Colophon"))
-
-
 if __name__ == "__main__":
     banner()
     for n, (num, title, cap) in enumerate(CHAPTERS, 1):
@@ -372,7 +311,5 @@ if __name__ == "__main__":
     for i, w in enumerate(WORKS, 1):
         work_card(i, *w)
     instruments()
-    margins()
     for link in LINKS:
         pill(*link)
-    colophon()

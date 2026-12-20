@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-1-light.svg?v=99b5b588" /><img src="assets/ch-1.svg?v=cac5f098" width="100%" alt="I. Preface" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/preface-light.svg?v=f50890c4" /><img src="assets/preface.svg?v=7396e244" width="100%" alt="Hello, I'm Aksan, someone who has to know how a thing works before I'm comfortable using it. When I build something like a multithreaded process manager in C, I end up following its mutexes and spinlocks down to the assembly. My thesis started the same way, from my own intuition about memory and confidence in language models. I like reasoning from first principles. More than once I've worked my way to an idea only to find it already in the literature, which taught me to read earlier and build on what's there. Where I'm headed: a research-capable, systems-aware, full-stack AI engineer." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-1-light.svg?v=99b5b588" /><img src="assets/ch-1.svg?v=cac5f098" width="100%" alt="I. Preface" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/preface-light.svg?v=605e6ef7" /><img src="assets/preface.svg?v=9ecf4dbf" width="100%" alt="Hello, I'm Aksan, someone who has to know how a thing works before I'm comfortable using it. When I build something like a multithreaded process manager in C, I end up following its mutexes and spinlocks down to the assembly. My thesis started the same way, from my own intuition about memory and confidence in language models. I like reasoning from first principles. More than once I've worked my way to an idea only to find it already in the literature, which taught me to read earlier and build on what's there. Where I'm headed: a research-capable, systems-aware, full-stack AI engineer." /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-2-light.svg?v=dfce94a8" /><img src="assets/ch-2.svg?v=deeed890" width="100%" alt="II. Current work" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/present-light.svg?v=6d917d10" /><img src="assets/present.svg?v=b234c979" width="100%" alt="Thesis: CAEM, Confidence-Aware Episodic Memory, reducing hallucination in LLMs. Building: Root to End, interactive simulations tracing systems concepts from the kernel up to the code. Writing: From Zero, a book on the layer of computing a CS degree assumes but rarely teaches. Next: an image-processing project. Exploring: AI engineering, research and web development. Planned: a hobby operating system in C, from scratch." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-2-light.svg?v=dfce94a8" /><img src="assets/ch-2.svg?v=deeed890" width="100%" alt="II. Current work" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/present-light.svg?v=494c1fd7" /><img src="assets/present.svg?v=9e0668d7" width="100%" alt="Thesis: CAEM, Confidence-Aware Episodic Memory, reducing hallucination in LLMs. Building: Root to End, interactive simulations tracing systems concepts from the kernel up to the code. Writing: From Zero, a book on the layer of computing a CS degree assumes but rarely teaches. Next: an image-processing project. Exploring: AI engineering, research and web development. Planned: a hobby operating system in C, from scratch." /></picture>
 </p>
 
 <p align="center">
@@ -27,23 +27,15 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-4-light.svg?v=a8bc9d29" /><img src="assets/ch-4.svg?v=c890a459" width="100%" alt="IV. Instruments" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/instruments-light.svg?v=3800d3e5" /><img src="assets/instruments.svg?v=4913750f" width="100%" alt="Languages: Python, C, JavaScript, TypeScript, PHP, LaTeX, Bash. Machine learning: PyTorch, Hugging Face, Lightning, scikit-learn, pandas, NumPy, W&B, Jupyter. Web: React, Node.js, Express, MongoDB, MySQL, MUI, Bootstrap. Tooling: Git, Linux, Vercel." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-4-light.svg?v=a8bc9d29" /><img src="assets/ch-4.svg?v=c890a459" width="100%" alt="IV. Instruments" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/instruments-light.svg?v=741bb08d" /><img src="assets/instruments.svg?v=d91fcaa7" width="100%" alt="Languages: Python, C, JavaScript, TypeScript, PHP, LaTeX, Bash. Machine learning: PyTorch, Hugging Face, Lightning, scikit-learn, pandas, NumPy, W&B, Jupyter. Web: React, Node.js, Express, MongoDB, MySQL, MUI, Bootstrap. Tooling: Git, Linux, Vercel." /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-5-light.svg?v=4f31faa8" /><img src="assets/ch-5.svg?v=e5e3c335" width="100%" alt="V. Margins" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/margins-light.svg?v=e3a7de60" /><img src="assets/margins.svg?v=dd0f04c6" width="100%" alt="Playing: Valorant, PUBG, CS2 and Clash Royale. Writing: personal journals, in LaTeX. Someday: a long list of places to see." /></picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-6-light.svg?v=bf2eaa5e" /><img src="assets/ch-6.svg?v=327a4935" width="100%" alt="VI. Correspondence" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-5-light.svg?v=399f6153" /><img src="assets/ch-5.svg?v=5fe8e1e2" width="100%" alt="V. Correspondence" /></picture>
 </p>
 <p align="center">
   <a href="mailto:aksangoni.alif@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg?v=8ae38eb8" /><img src="assets/link-email.svg?v=9ffa2562" width="49%" alt="Email: aksangoni.alif@gmail.com" /></picture></a>
   <a href="https://www.linkedin.com/in/aizaz-alif-b137aa1b7/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg?v=90205d8e" /><img src="assets/link-linkedin.svg?v=ece2f307" width="49%" alt="LinkedIn" /></picture></a>
   <a href="https://github.com/aksaN000"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-github-light.svg?v=165c00db" /><img src="assets/link-github.svg?v=0c15938b" width="49%" alt="GitHub: @aksaN000" /></picture></a>
   <a href="https://www.facebook.com/aksan.alif55"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-facebook-light.svg?v=e68f824d" /><img src="assets/link-facebook.svg?v=0221e518" width="49%" alt="Facebook" /></picture></a>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/colophon-light.svg?v=ee1a3dd1" /><img src="assets/colophon.svg?v=6ae7e9f4" width="100%" alt="Set in Cormorant Garamond and JetBrains Mono. Composed in Dhaka." /></picture>
 </p>
