@@ -172,7 +172,7 @@ WORKS = [
     ("caem-thesis", "THESIS · LLMS", "CAEM",
      "Confidence-aware episodic memory with a self-improvement loop. Cuts hallucination in open-domain QA: +20.3% exact match, −29.4% hallucination over the baseline.",
      "PYTHON · PYTORCH · QWEN-2.5 · FAISS · LORA"),
-    ("Sam2-sar-Flood-mapping", "PAPER · COMPUTER VISION", "SAM 2 × Radar Floods",
+    ("Sam2-sar-Flood-mapping", "RESEARCH · COMPUTER VISION", "SAM 2 × Radar Floods",
      "Parameter-efficient adaptation of Segment Anything to Sentinel-1 SAR flood mapping. Four PEFT methods, five backbones, one public test set.",
      "PYTORCH LIGHTNING · TRANSFORMERS · PEFT"),
     ("khayal", "FULL STACK · LIVE", "Khayal",

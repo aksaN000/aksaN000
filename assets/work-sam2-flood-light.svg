@@ -16,7 +16,7 @@
 <rect x="0.5" y="0.5" width="439" height="267" fill="none" stroke="#e3ddd0"/>
 <path d="M7.5,15.5V7.5H15.5 M424.5,7.5H432.5V15.5 M432.5,252.5V260.5H424.5 M15.5,260.5H7.5V252.5" fill="none" stroke="#7a5718" stroke-width="1"/>
 <text x="30.0" y="46.0" class="mono" font-size="12" fill="#7a5718" text-anchor="start" letter-spacing="0.2em">02</text>
-<text x="62.0" y="46.0" class="mono" font-size="11.5" fill="#3e3a33" text-anchor="start" letter-spacing="0.22em">PAPER · COMPUTER VISION</text>
+<text x="62.0" y="46.0" class="mono" font-size="11.5" fill="#3e3a33" text-anchor="start" letter-spacing="0.22em">RESEARCH · COMPUTER VISION</text>
 <text x="410.0" y="48.0" class="serif" font-size="22" fill="#3e3a33" text-anchor="end">↗</text>
 <text x="29.0" y="98.0" class="serif-lt" font-size="34" fill="#15130f" text-anchor="start">SAM 2 × Radar Floods</text>
 <text x="30.0" y="132.0" class="serif-it" font-size="18.5" fill="#3e3a33" text-anchor="start">Parameter-efficient adaptation of Segment Anything to</text>
