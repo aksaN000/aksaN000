@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-3-light.svg?v=127427e4" /><img src="assets/ch-3.svg?v=7d2cf7b6" width="100%" alt="III. Selected works" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-3-light.svg?v=a71c4ba8" /><img src="assets/ch-3.svg?v=4858be33" width="100%" alt="III. Selected works" /></picture>
 </p>
 <p align="center">
   <a href="https://github.com/aksaN000/caem-thesis"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-caem-thesis-light.svg?v=8992be6a" /><img src="assets/work-caem-thesis.svg?v=27220531" width="49%" alt="CAEM: confidence-aware episodic memory that reduces LLM hallucination" /></picture></a>
@@ -21,7 +21,8 @@
   <a href="https://github.com/aksaN000/A-Comparative-Analysis-of-Traditional-Machine-Learning"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-text-classifiers-light.svg?v=962f620d" /><img src="assets/work-text-classifiers.svg?v=4f3f4f5b" width="49%" alt="Text classifiers compared: classical ML, RNNs and transformers across 25 experiments" /></picture></a>
   <a href="https://github.com/aksaN000/process-manager"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-process-manager-light.svg?v=ac1ca79e" /><img src="assets/work-process-manager.svg?v=03a3c3b7" width="49%" alt="Process Manager: simulated OS process table in C with POSIX threads" /></picture></a>
   <a href="https://github.com/aksaN000/vae-music-clustering"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-vae-music-clustering-light.svg?v=f98707aa" /><img src="assets/work-vae-music-clustering.svg?v=2c3423e3" width="49%" alt="Seven VAEs for multilingual music clustering" /></picture></a>
-  <a href="https://github.com/aksaN000/memestack"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-memestack-light.svg?v=0e888acd" /><img src="assets/work-memestack.svg?v=4c7d1389" width="49%" alt="MemeStack: full-stack meme studio and community" /></picture></a>
+  <a href="https://khayal-art.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-khayal-light.svg?v=d55b13c7" /><img src="assets/work-khayal.svg?v=6efbcae9" width="49%" alt="Khayal: a home for Bangladeshi artists, with an AI assistant that finds art by mood or photo" /></picture></a>
+  <a href="https://ayojon-rentals.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/work-ayojon-light.svg?v=c8324163" /><img src="assets/work-ayojon.svg?v=eabb0619" width="49%" alt="Ayojon: equipment rental by the hour, day, week or month in Bangladesh" /></picture></a>
 </p>
 
 <p align="center">

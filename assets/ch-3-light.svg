@@ -13,8 +13,8 @@
 <rect width="900" height="78" fill="#ffffff"/><rect x="0.5" y="0.5" width="899" height="77" fill="none" stroke="#ffffff"/>
 <text x="36.0" y="50.0" class="serif-it" font-size="30" fill="#7a5718" text-anchor="start">III</text>
 <text x="81.3" y="50.0" class="serif-lt" font-size="32" fill="#15130f" text-anchor="start">Selected works</text>
-<line x1="290.4" y1="42.5" x2="705.5" y2="42.5" stroke="#e3ddd0"/>
-<circle cx="705.5" cy="42.5" r="1.6" fill="#7a5718"/>
-<text x="864.0" y="46.0" class="mono" font-size="11.5" fill="#3e3a33" text-anchor="end" letter-spacing="0.26em">EIGHT PROJECTS</text>
+<line x1="290.4" y1="42.5" x2="715.4" y2="42.5" stroke="#e3ddd0"/>
+<circle cx="715.4" cy="42.5" r="1.6" fill="#7a5718"/>
+<text x="864.0" y="46.0" class="mono" font-size="11.5" fill="#3e3a33" text-anchor="end" letter-spacing="0.26em">NINE PROJECTS</text>
 
 </svg>

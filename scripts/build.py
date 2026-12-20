@@ -95,7 +95,7 @@ def banner():
 CHAPTERS = [
     ("I", "Preface", "WHO I AM"),
     ("II", "Current work", "IN PROGRESS"),
-    ("III", "Selected works", "EIGHT PROJECTS"),
+    ("III", "Selected works", "NINE PROJECTS"),
     ("IV", "Instruments", "WHAT I BUILD WITH"),
     ("V", "Margins", "OFF THE CLOCK"),
     ("VI", "Correspondence", "WHERE TO FIND ME"),
@@ -214,9 +214,12 @@ WORKS = [
     ("vae-music-clustering", "RESEARCH · GENERATIVE", "VAE Music Clustering",
      "Seven variational autoencoders, from beta-VAE to a multimodal audio + lyrics model, clustering songs across four languages and three genres.",
      "PYTORCH · LIBROSA · SCIKIT-LEARN · UMAP"),
-    ("memestack", "FULL STACK · LIVE", "MemeStack",
-     "A meme studio and community: canvas editor, template library, collaborations, challenges, groups and moderation, deployed on Vercel.",
-     "REACT · MUI · EXPRESS · MONGODB · CLOUDINARY"),
+    ("khayal", "FULL STACK · LIVE", "Khayal",
+     "A home for Bangladeshi artists to show, connect, sell and exhibit. Its assistant, Rubai, finds art by mood or by photo through Gemini image embeddings.",
+     "NEXT.JS · EXPRESS · MONGODB · GEMINI · ABLY"),
+    ("ayojon", "FULL STACK · LIVE", "Ayojon",
+     "Equipment rental for Bangladesh by the hour, day, week or month. Live stock for every date, Stripe payments, handover codes and deposit claims with photos.",
+     "NEXT.JS · EXPRESS · MONGODB · STRIPE"),
 ]
 
 
