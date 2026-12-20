@@ -121,8 +121,8 @@ def chapter(num, title, caption, idx):
 
 # ───────────────────────────── preface ─────────────────────────────
 PREFACE = [
-    "I'm Aksan, a final-year CSE student at BRAC University. I work on making language models more reliable "
-    "(my thesis cuts hallucination with confidence-aware memory) and build full-stack web apps.",
+    "I'm Aksan, a final-year CSE student at BRAC University. I work on making AI more reliable "
+    "and build full-stack web apps.",
 ]
 
 
