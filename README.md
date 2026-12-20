@@ -1,8 +1,6 @@
 ## Md. Aksan Gony Alif
 
-AI research, systems and web. Final-year CSE at BRAC University, Dhaka.
-
-I work on making AI more reliable and build full-stack web apps.
+Final-year CSE student at BRAC University, Dhaka. I work on making AI more reliable, build full-stack web apps, and am learning systems one layer at a time.
 
 ### Current work
 
