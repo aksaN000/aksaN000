@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-2-light.svg?v=dfce94a8" /><img src="assets/ch-2.svg?v=deeed890" width="100%" alt="II. Current work" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/present-light.svg?v=59180fc6" /><img src="assets/present.svg?v=54daa964" width="100%" alt="Thesis: CAEM, Confidence-Aware Episodic Memory, reducing hallucination in LLMs. Building: Root to End, interactive simulations tracing systems concepts from the kernel up to the code. Writing: From Zero, a book on the layer of computing a CS degree assumes but rarely teaches. Next: an image-processing project. Exploring: AI engineering, research and web development. Planned: a hobby operating system in C, from scratch." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-2-light.svg?v=dfce94a8" /><img src="assets/ch-2.svg?v=deeed890" width="100%" alt="II. Current work" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/present-light.svg?v=1836ad63" /><img src="assets/present.svg?v=43083d4e" width="100%" alt="Thesis: CAEM, Confidence-Aware Episodic Memory, reducing hallucination in LLMs. Building: Root to End, interactive simulations tracing systems concepts from the kernel up to the code. Writing: From Zero, a book on the layer of computing a CS degree assumes but rarely teaches. Next: an image-processing project. Exploring: AI engineering, research and web development. Planned: a hobby operating system in C, from scratch." /></picture>
 </p>
 
 <p align="center">
