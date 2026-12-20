@@ -140,9 +140,10 @@ def preface():
 
 # ─────────────────────────── present tense ───────────────────────────
 PRESENT = [
-    ("THESIS", "CAEM: cutting hallucination in language models with confidence-aware episodic memory."),
+    ("THESIS", "CAEM: cutting hallucination in language models with confidence-aware episodic memory. Now writing it up."),
+    ("NEXT", "An image-processing project, starting now."),
     ("BUILDING", "Khayal, a home for Bangladeshi artists, and Root to End, systems concepts traced from the kernel up."),
-    ("WRITING", "From Zero, a book on the layer of computing a CS degree assumes but rarely teaches."),
+    ("LONG TERM", "From Zero, a book on the computing a CS degree rarely teaches, and a hobby operating system in C."),
 ]
 
 
