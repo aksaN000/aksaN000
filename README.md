@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-1-light.svg?v=99b5b588" /><img src="assets/ch-1.svg?v=cac5f098" width="100%" alt="I. Preface" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/preface-light.svg?v=26c7b00a" /><img src="assets/preface.svg?v=64a98f66" width="100%" alt="Hello, I'm Aksan, someone who has to know how a thing works before I'm comfortable using it. When I build something like a multithreaded process manager in C, I end up following its mutexes and spinlocks down to the assembly. My thesis started the same way, from my own intuition about memory and confidence in language models. I like reasoning from first principles. More than once I've worked my way to an idea only to find it already in the literature, which taught me to read earlier and build on what's there. Where I'm headed: a research-capable, systems-aware, full-stack AI engineer." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-1-light.svg?v=99b5b588" /><img src="assets/ch-1.svg?v=cac5f098" width="100%" alt="I. Preface" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/preface-light.svg?v=26c7b00a" /><img src="assets/preface.svg?v=64a98f66" width="100%" alt="I'm Aksan, a final-year CSE student at BRAC University. I work on making AI more reliable and build full-stack web apps." /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-2-light.svg?v=dfce94a8" /><img src="assets/ch-2.svg?v=deeed890" width="100%" alt="II. Current work" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/present-light.svg?v=1836ad63" /><img src="assets/present.svg?v=43083d4e" width="100%" alt="Thesis: CAEM, Confidence-Aware Episodic Memory, reducing hallucination in LLMs. Building: Root to End, interactive simulations tracing systems concepts from the kernel up to the code. Writing: From Zero, a book on the layer of computing a CS degree assumes but rarely teaches. Next: an image-processing project. Exploring: AI engineering, research and web development. Planned: a hobby operating system in C, from scratch." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-2-light.svg?v=dfce94a8" /><img src="assets/ch-2.svg?v=deeed890" width="100%" alt="II. Current work" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/present-light.svg?v=1836ad63" /><img src="assets/present.svg?v=43083d4e" width="100%" alt="THESIS: CAEM: reducing hallucinations in language models with confidence-aware episodic memory. Now writing it up. NEXT: An image-processing project, starting now. BUILDING: Khayal, a home for Bangladeshi artists, and Root to End, systems concepts traced from the kernel up. LONG TERM: From Zero, a book on the computing a CS degree rarely teaches, and a hobby operating system in C." /></picture>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-4-light.svg?v=a8bc9d29" /><img src="assets/ch-4.svg?v=c890a459" width="100%" alt="IV. Instruments" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/instruments-light.svg?v=741bb08d" /><img src="assets/instruments.svg?v=d91fcaa7" width="100%" alt="Languages: Python, C, JavaScript, TypeScript, PHP, LaTeX, Bash. Machine learning: PyTorch, Hugging Face, Lightning, scikit-learn, pandas, NumPy, W&B, Jupyter. Web: React, Node.js, Express, MongoDB, MySQL, MUI, Bootstrap. Tooling: Git, Linux, Vercel." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/ch-4-light.svg?v=a8bc9d29" /><img src="assets/ch-4.svg?v=c890a459" width="100%" alt="IV. Instruments" /></picture><picture><source media="(prefers-color-scheme: light)" srcset="assets/instruments-light.svg?v=741bb08d" /><img src="assets/instruments.svg?v=d91fcaa7" width="100%" alt="LANGUAGES: Python, C, JavaScript, TypeScript, PHP, LaTeX, Bash; MACHINE LEARNING: PyTorch, Hugging Face, Lightning, scikit-learn, pandas, NumPy, W&amp;B, Jupyter; WEB: Next.js, React, Node.js, Express, MongoDB, Tailwind, MySQL; TOOLING: Git, Linux, Vercel" /></picture>
 </p>
 
 <p align="center">
