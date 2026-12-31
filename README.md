@@ -10,8 +10,9 @@ Final-year CSE student at BRAC University, Dhaka. I work on making AI more relia
 ### Selected works
 
 **Research**
-- [CAEM](https://github.com/aksaN000/caem-thesis) · Confidence-aware episodic memory with a self-improvement loop: +20.3% exact match and −29.4% hallucination over the baseline.
+- **CAEM** · Confidence-aware episodic memory with self-training to reduce LLM hallucination. Version 3 coming soon.
 - [SAM 2 × Radar Floods](https://github.com/aksaN000/Sam2-sar-Flood-mapping) · Parameter-efficient adaptation of Segment Anything to Sentinel-1 SAR flood mapping.
+- [Bird Segmentation × Species](https://github.com/aksaN000/cub200-joint-unet) · U-Net and Attention U-Net that segment a bird and name its species: 82.8% top-1, 0.956 mIoU.
 - [Continual Learning](https://github.com/aksaN000/Continual-Learning) · Elastic weight consolidation versus experience replay for a BERT intent classifier.
 - [VAE Music Clustering](https://github.com/aksaN000/vae-music-clustering) · Seven variational autoencoders clustering songs across four languages and three genres.
 - [Text Classifiers, Compared](https://github.com/aksaN000/A-Comparative-Analysis-of-Traditional-Machine-Learning) · 25 experiments across classical ML, RNNs and transformers.
